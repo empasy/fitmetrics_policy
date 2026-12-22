@@ -1,6 +1,6 @@
 # Solicitar la eliminación de la cuenta
 
-**Última actualización:** 16 de noviembre de 2026
+**Última actualización:** 22 de diciembre de 2026
 
 ## Introducción
 
@@ -34,17 +34,21 @@ Cuando se elimina tu cuenta, se borran de forma permanente de nuestros servidore
 * **Datos de salud y entrenamiento:** todo tu historial de entrenamiento, los registros de frecuencia cardíaca, las métricas calculadas (Calorías, TRIMP), los resúmenes de sesión y los récords personales.
 * **Ficha de salud:** tus condiciones médicas, alergias, historial de lesiones y contacto de emergencia, junto con el registro de tu consentimiento.
 * **Notas del equipo:** las notas privadas que el equipo de los centros llevaba sobre ti.
-* **Mensajes de tus centros:** los avisos de tu plan y los saludos de cumpleaños que recibiste en la app, con su estado (si los cerraste, si se cancelaron y si se envió su notificación).
-* **Preferencias de notificaciones:** tu elección en «Avisos de tu plan», con su fecha y la versión del texto que viste.
+* **Mensajes de tus centros:** los avisos de tu plan, los saludos de cumpleaños y las ofertas para volver que tus centros te enviaron, también los que no llegaste a ver, con su estado (si los cerraste, si se cancelaron y si se envió su notificación) y, en los saludos de cumpleaños, el convenio que tu centro eligió como regalo.
+* **Tus «OK, leído» de los avisos de tus centros:** el registro de qué avisos marcaste como leídos y cuándo. El número de personas que leyeron cada aviso no cambia, porque no lleva nombres.
+* **Preferencias de notificaciones:** tus elecciones en «Avisos de tu plan» y en «Saludos y beneficios de tus centros», cada una con su fecha y la versión del texto que viste.
+* **Comprobantes de pago de competencias** que subiste tú, con sus datos bancarios.
 * **Datos del dispositivo:** tus tokens de notificaciones (los identificadores con los que te enviamos notificaciones push) y cualquier otra asociación de dispositivos registrada.
 
-Se cancelan tus reservas de clases futuras.
+Se cancelan tus reservas de clases futuras, y sales de tus inscripciones en competencias que aún no tienen resultado.
 
 ## Conservación de datos
 
 Los centros donde fuiste miembro conservan el historial de tus membresías, pagos y reservas de clases pasadas como parte de sus registros comerciales. Esos registros pueden incluir tu nombre y tu correo electrónico.
 
-Si fuiste parte del equipo de un centro, el registro de quién editó por última vez cada mensaje del centro, y cuándo, se conserva hasta que alguien vuelva a editar ese mensaje.
+Si fuiste parte del equipo de un centro, el registro de quién editó por última vez cada mensaje del centro, y cuándo, se conserva hasta que alguien vuelva a editar ese mensaje. Los avisos que enviaste a tu centro se conservan con tu nombre durante 90 días desde su envío. Los convenios son del centro y no se borran con tu cuenta: quién creó cada uno, y cuándo, se conserva hasta que se elimine el convenio, y quién lo editó por última vez, hasta que alguien vuelva a editarlo o se elimine.
+
+Las competencias conservan como registro de su organización tus aceptaciones del reglamento, el historial de cambios de tus inscripciones y las inscripciones que terminaron (canceladas, rechazadas o retiradas), con tu nombre y tu correo. Una inscripción con resultado conserva el resultado, sin tu nombre ni tu correo. Con estos registros pueden quedar tu talla de polera y el centro que representaba la inscripción. Un comprobante de pago que subió la organización o un compañero de equipo se borra 90 días después del último día de la competencia, como todos los comprobantes.
 
 No guardamos copias ocultas de tus datos de salud.
 
