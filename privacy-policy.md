@@ -1,6 +1,6 @@
 # Política de privacidad de Fit Metrics
 
-**Versión 5** · **Última actualización:** 22 de diciembre de 2026
+**Versión 6** · **Última actualización:** 29 de diciembre de 2026
 
 ## Introducción
 
@@ -179,6 +179,8 @@ Enlaces a las políticas de privacidad de los proveedores de servicios de tercer
 * [Firebase Cloud Messaging](https://firebase.google.com/support/privacy/), que envía las notificaciones push (sección 6).
 * [Servicio de notificaciones push de Apple (APNs)](https://www.apple.com/legal/privacy/), por el que llegan las notificaciones a iPhone.
 
+Panel Fit Metrics: al abrir «Datos del centro», el navegador de quien administra el centro descarga los mapas desde [OpenStreetMap](https://osmfoundation.org/wiki/Privacy_Policy) (tile.openstreetmap.org), que recibe su dirección IP, como ocurre con cualquier sitio que se visita. Fit Metrics no le envía otros datos. Si usa «Mi ubicación», el navegador le pide permiso y usa esa ubicación solo para centrar el mapa (y descarga de OpenStreetMap los mapas de esa zona): Fit Metrics no la recibe ni la guarda, salvo que se guarde ese punto como la ubicación del centro.
+
 ## Cookies
 
 Las cookies son archivos con una pequeña cantidad de datos que se usan comúnmente como identificadores únicos anónimos. Los sitios web que visitas los envían a tu navegador y se guardan en la memoria interna de tu dispositivo.
@@ -234,6 +236,7 @@ Podemos actualizar nuestra Política de privacidad de vez en cuando, así que te
 | 3 | 16 de noviembre de 2026 | En español. Mensajes de tu centro y notificaciones push: Firebase Cloud Messaging, APNs, tokens de notificaciones, cuánto tiempo se guardan y cómo dejar de recibirlos. El permiso de notificaciones. «Cookies» ya no ofrece aceptar o rechazar cookies, un ajuste que la app no tiene. |
 | 4 | 22 de diciembre de 2026 | «Saludos y beneficios de tus centros»: la oferta para volver, el regalo y la notificación del cumpleaños, cómo te preguntamos, qué guardamos de tu respuesta y cómo dejar de recibirlos. Convenios de tu centro: quién los ve, que no compartimos tus datos con sus empresas y qué guardamos de quién los crea o edita. |
 | 5 | 22 de diciembre de 2026 | Competencias (sección 8): la inscripción, la talla de polera, el centro que representa la inscripción y el comprobante de pago, quién los ve y cuánto tiempo se guardan. El género: se pregunta al crear la cuenta, con «Prefiero no decirlo», y se usa solo para las calorías y la carga de entrenamiento. Cómo se calculan tus zonas. Los permisos de cámara y fotos para el comprobante. Avisos de tu centro: qué guardamos del aviso y de tu «OK, leído», que el equipo del centro ve solo cuántos lo leyeron, y que se borran a los 90 días. |
+| 6 | 29 de diciembre de 2026 | Mapa del panel (OpenStreetMap y «Mi ubicación»). |
 
 ## Contacto
 
