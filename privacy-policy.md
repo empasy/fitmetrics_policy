@@ -1,6 +1,6 @@
 # Política de privacidad de Fit Metrics
 
-**Versión 7** · **Última actualización:** [FECHA]
+**Versión 7** · **Última actualización:** 30 de diciembre de 2026
 
 ## Introducción
 
@@ -279,7 +279,7 @@ Podemos actualizar nuestra Política de privacidad de vez en cuando, así que te
 | 4 | 22 de diciembre de 2026 | «Saludos y beneficios de tus centros»: la oferta para volver, el regalo y la notificación del cumpleaños, cómo te preguntamos, qué guardamos de tu respuesta y cómo dejar de recibirlos. Convenios de tu centro: quién los ve, que no compartimos tus datos con sus empresas y qué guardamos de quién los crea o edita. |
 | 5 | 22 de diciembre de 2026 | Competencias (sección 8): la inscripción, la talla de polera, el centro que representa la inscripción y el comprobante de pago, quién los ve y cuánto tiempo se guardan. El género: se pregunta al crear la cuenta, con «Prefiero no decirlo», y se usa solo para las calorías y la carga de entrenamiento. Cómo se calculan tus zonas. Los permisos de cámara y fotos para el comprobante. Avisos de tu centro: qué guardamos del aviso y de tu «OK, leído», que el equipo del centro ve solo cuántos lo leyeron, y que se borran a los 90 días. |
 | 6 | 29 de diciembre de 2026 | Mapa del panel (OpenStreetMap y «Mi ubicación»). |
-| 7 | [FECHA] | El sitio fitmetrics.cl (sección 9): las competencias y los resultados públicos, qué se muestra de cada inscripción, quién aparece como «Atleta» y cómo pedir que te retiremos; la cuenta y el perfil en el sitio, con la versión y la fecha de la política que aceptas; lo que guarda tu navegador y tu dirección IP. El centro que representa una inscripción aparece junto a su resultado en el sitio. |
+| 7 | 30 de diciembre de 2026 | El sitio fitmetrics.cl (sección 9): las competencias y los resultados públicos, qué se muestra de cada inscripción, quién aparece como «Atleta» y cómo pedir que te retiremos; la cuenta y el perfil en el sitio, con la versión y la fecha de la política que aceptas; lo que guarda tu navegador y tu dirección IP. El centro que representa una inscripción aparece junto a su resultado en el sitio. |
 
 ## Contacto
 

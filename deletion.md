@@ -1,6 +1,6 @@
 # Solicitar la eliminación de la cuenta
 
-**Última actualización:** [FECHA]
+**Última actualización:** 30 de diciembre de 2026
 
 ## Introducción
 
