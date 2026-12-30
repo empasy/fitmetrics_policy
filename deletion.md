@@ -1,6 +1,6 @@
 # Solicitar la eliminación de la cuenta
 
-**Última actualización:** 22 de diciembre de 2026
+**Última actualización:** [FECHA]
 
 ## Introducción
 
@@ -11,6 +11,8 @@ No necesitas tener la app instalada para solicitar la eliminación.
 ## Cómo solicitar la eliminación de la cuenta
 
 **En la app:** abre tu perfil y elige **Eliminar mi cuenta**. La cuenta se elimina de inmediato.
+
+**En fitmetrics.cl:** entra a tu cuenta, abre **Mi cuenta** › **Ajustes** y elige **Eliminar mi cuenta**. Te pedimos tu contraseña otra vez. La cuenta se elimina de inmediato.
 
 **Por correo**, si ya no tienes la app:
 

@@ -4,7 +4,7 @@
 
 ## Introducción
 
-**Misticode** creó la app **Fit Metrics** como una app gratuita con fines comerciales. **Misticode** presta este SERVICIO y está pensado para usarse tal como está. El Servicio incluye la app y el sitio web **fitmetrics.cl**, que usan la misma cuenta: la cuenta que creas en uno sirve para entrar al otro. **[REVISAR: como en la sección 9, «Tu cuenta en fitmetrics.cl».]**
+**Misticode** creó la app **Fit Metrics** como una app gratuita con fines comerciales. **Misticode** presta este SERVICIO y está pensado para usarse tal como está. El Servicio incluye la app y el sitio web **fitmetrics.cl**, que usan la misma cuenta: la cuenta que creas en uno sirve para entrar al otro.
 
 Esta página informa a los visitantes sobre nuestras políticas de recopilación, uso y divulgación de Información Personal si deciden usar nuestro Servicio.
 
@@ -117,7 +117,7 @@ Los centros pueden registrar en la app sus convenios con otras empresas o servic
 * Si eres parte del equipo de un centro, guardamos quién creó cada convenio y quién lo editó por última vez, y cuándo. Quién lo creó se conserva hasta que se elimine el convenio, y quién lo editó, hasta que alguien vuelva a editarlo o se elimine el convenio, también después de eliminar tu cuenta.
 
 ### 8. Competencias
-Si te inscribes en una competencia desde la app o desde fitmetrics.cl, guardamos tu inscripción para que la organización de la competencia la administre: **[REVISAR: la inscripción desde fitmetrics.cl. Si el sitio todavía no permite inscribirse cuando se publique esta versión, dejar solo «desde la app».]**
+Si te inscribes en una competencia desde la app o desde fitmetrics.cl, guardamos tu inscripción para que la organización de la competencia la administre:
 * La categoría y el heat, tu nombre visible en la competencia y, si compites en equipo, tus compañeros, el correo con que los invitas y el nombre del equipo.
 * Tu aceptación del reglamento y descargo de la competencia, con su versión y su fecha.
 * Si aceptas que tu frecuencia cardíaca y tus calorías se muestren en la pantalla del evento.
@@ -168,29 +168,28 @@ Los resultados de cada categoría se muestran en fitmetrics.cl a cualquier perso
 
 No se muestran tu nombre completo, tu correo, tu carril, tu frecuencia cardíaca, tus calorías, tu talla ni tus datos de pago.
 
-Apareces como «Atleta», con tu dorsal y tu resultado, sin tu nombre, si:
-* no aceptaste que tu frecuencia cardíaca y tus calorías se muestren en la pantalla del evento; **[REVISAR: hoy los resultados públicos muestran el nombre igual. Antes de publicar, el sitio debe usar esta respuesta, o se quita este punto.]**
-* nos pediste que te retiremos (ver abajo); **[REVISAR: retirar un nombre de los resultados todavía no tiene una función. Confirmar cómo se hará antes de publicar.]**
-* eliminaste tu cuenta. Tu resultado se conserva sin tu nombre (ver «Conservación y eliminación de datos»).
+Tu inscripción aparece como «Atleta», con tu dorsal y tu resultado, sin tu nombre ni el centro, si:
+* respondiste que no a mostrar tu frecuencia cardíaca y tus calorías en la pantalla del evento. Si compites en equipo, basta con que un integrante haya respondido que no;
+* nos pediste que te retiremos (ver abajo).
 
-**Cómo pedir que te retiremos:** escríbenos a **fitmetrics@gmail.com** o por Instagram a **@fit.metrics**, con el nombre de la competencia y tu dorsal o tu nombre como aparece en los resultados. Te retiramos de esa competencia en fitmetrics.cl. **[REVISAR: el plazo para retirarte y si el retiro vale también para las próximas competencias.]**
+Si eliminas tu cuenta, borramos tu nombre de tus inscripciones y tu resultado se conserva sin él: aparece como «Atleta» o, si compites en equipo, con el nombre del equipo (ver «Conservación y eliminación de datos»).
+
+**Cómo pedir que te retiremos:** escríbenos a **fitmetrics@gmail.com** o por Instagram a **@fit.metrics**, con el nombre de la competencia y tu dorsal o tu nombre como aparece en los resultados. Te retiramos en un plazo de 10 días hábiles, y el retiro vale también para las próximas competencias en que te inscribas: en fitmetrics.cl apareces como «Atleta».
 
 #### Tu cuenta en fitmetrics.cl
-**[REVISAR: esta parte y la siguiente valen cuando el sitio permita crear una cuenta y entrar. Si al publicar esta versión todavía no lo permite, se quitan.]**
-
 Puedes crear tu cuenta en fitmetrics.cl con tu correo electrónico y una contraseña. Te pedimos los mismos datos que la app: tu nombre y tu correo y, si los completas, tu fecha de nacimiento, tu género, tu peso y tu altura (secciones 1 y 2). Tu contraseña la guarda Firebase Authentication, el servicio de Google con el que entras: nosotros no la vemos.
 
 Cuando creas tu cuenta en el sitio, aceptas esta Política de privacidad. Guardamos la versión que aceptaste y la fecha en que la aceptaste.
 
 #### Tu perfil en fitmetrics.cl
-Con tu sesión iniciada, en tu perfil ves tus resultados en competencias y tus sesiones de entrenamiento, con sus resúmenes y tu frecuencia cardíaca. Solo los ves tú: no son públicos y no aparecen en los resultados de las competencias. También puedes cambiar los datos de tu perfil, que son los mismos de la app. **[REVISAR: confirmar qué ajustes trae el perfil del sitio al publicar (notificaciones, ficha de salud, eliminar la cuenta) y nombrarlos aquí solo si existen.]**
+Con tu sesión iniciada, en tu perfil ves tus resultados en competencias y tus sesiones de entrenamiento, con sus resúmenes y tu frecuencia cardíaca. Solo los ves tú: no son públicos y no aparecen en los resultados de las competencias. En «Ajustes» puedes cambiar los datos de tu perfil, que son los mismos de la app; elegir tus notificaciones; completar tu ficha de salud y tu contacto de emergencia (sección 3), que el sitio no guarda en tu navegador; cambiar tu contraseña, y eliminar tu cuenta, como en la app (ver «Conservación y eliminación de datos»).
 
 #### Lo que guarda tu navegador
-* **Tu sesión:** si entras a tu cuenta en fitmetrics.cl, el navegador guarda tu sesión de Firebase Authentication en su almacenamiento local, para que no tengas que volver a entrar cada vez. Se borra cuando cierras sesión.
-* **Sin cookies de publicidad ni de analítica:** el sitio no usa cookies de publicidad ni de analítica, ni carga scripts de terceros. Sus fuentes tipográficas se sirven desde el propio sitio. **[REVISAR: confirmar antes de publicar que el sitio en producción sigue sin analítica.]**
+* **Tu sesión:** si entras a tu cuenta en fitmetrics.cl, el navegador guarda tu sesión de Firebase Authentication en su almacenamiento local (IndexedDB o, si no está disponible, localStorage), para que no tengas que volver a entrar cada vez. Se borra cuando cierras sesión.
+* **Sin cookies de publicidad ni de analítica:** el sitio no usa cookies de publicidad ni de analítica, ni carga scripts de terceros. Sus fuentes tipográficas se sirven desde el propio sitio.
 
 #### Tu dirección IP
-Como cualquier sitio, nuestros servidores reciben la dirección IP de tu navegador con cada solicitud. Para las páginas públicas la usamos solo para limitar cuántas solicitudes recibimos en un minuto desde una misma dirección, y no la guardamos con tu cuenta ni en nuestra base de datos. Los registros técnicos de los servidores pueden incluirla, y se borran automáticamente. **[REVISAR: el plazo en que se borran los registros técnicos de los servidores.]**
+Como cualquier sitio, nuestros servidores reciben la dirección IP de tu navegador con cada solicitud. Para las páginas públicas la usamos solo para limitar cuántas solicitudes recibimos en un minuto desde una misma dirección, y no la guardamos con tu cuenta ni en nuestra base de datos. Los registros técnicos de los servidores pueden incluirla, y se borran automáticamente a los 30 días.
 
 ## Quién puede ver tu información
 
@@ -217,7 +216,7 @@ Enlaces a las políticas de privacidad de los proveedores de servicios de tercer
 * [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
 * [Firebase](https://firebase.google.com/support/privacy/) (Authentication, Cloud Firestore, Realtime Database, Cloud Storage, Remote Config y Performance Monitoring) y [Google Cloud](https://cloud.google.com/terms/cloud-privacy-notice), que alojan nuestra base de datos, archivos y servidores.
 * [Firebase Cloud Messaging](https://firebase.google.com/support/privacy/), que envía las notificaciones push (sección 6).
-* [Firebase Hosting](https://firebase.google.com/support/privacy/), que sirve el sitio fitmetrics.cl y recibe la dirección IP de quien lo visita, como cualquier servidor web. Los logos de las competencias se descargan desde Cloud Storage, de Google. **[REVISAR: confirmar el hosting de producción del sitio.]**
+* [Firebase Hosting](https://firebase.google.com/support/privacy/), que sirve el sitio fitmetrics.cl y recibe la dirección IP de quien lo visita, como cualquier servidor web. Los logos de las competencias se descargan desde Cloud Storage, de Google.
 * [Servicio de notificaciones push de Apple (APNs)](https://www.apple.com/legal/privacy/), por el que llegan las notificaciones a iPhone.
 
 Panel Fit Metrics: al abrir «Datos del centro», el navegador de quien administra el centro descarga los mapas desde [OpenStreetMap](https://osmfoundation.org/wiki/Privacy_Policy) (tile.openstreetmap.org), que recibe su dirección IP, como ocurre con cualquier sitio que se visita. Fit Metrics no le envía otros datos. Si usa «Mi ubicación», el navegador le pide permiso y usa esa ubicación solo para centrar el mapa (y descarga de OpenStreetMap los mapas de esa zona): Fit Metrics no la recibe ni la guarda, salvo que se guarde ese punto como la ubicación del centro.
@@ -250,7 +249,7 @@ Estos Servicios no están dirigidos a menores de 13 años. No recopilamos a sabi
 
 ## Conservación y eliminación de datos
 
-Conservamos tu información personal solo durante el tiempo necesario para los fines descritos en esta Política de privacidad. Tienes derecho a solicitar la eliminación de tu cuenta. Puedes hacerlo directamente desde tu perfil en la app o escribiendo a nuestro correo de soporte.
+Conservamos tu información personal solo durante el tiempo necesario para los fines descritos en esta Política de privacidad. Tienes derecho a solicitar la eliminación de tu cuenta. Puedes hacerlo directamente desde tu perfil en la app, en «Ajustes» de tu perfil en fitmetrics.cl o escribiendo a nuestro correo de soporte.
 
 Eliminar tu cuenta:
 * Borra tu perfil y tu foto de perfil, tus sesiones de entrenamiento (incluidos los datos de frecuencia cardíaca), tus récords personales y tu ficha de salud.
