@@ -1,10 +1,10 @@
 # Política de privacidad de Fit Metrics
 
-**Versión 6** · **Última actualización:** 29 de diciembre de 2026
+**Versión 7** · **Última actualización:** 30 de diciembre de 2026
 
 ## Introducción
 
-**Misticode** creó la app **Fit Metrics** como una app gratuita con fines comerciales. **Misticode** presta este SERVICIO y está pensado para usarse tal como está.
+**Misticode** creó la app **Fit Metrics** como una app gratuita con fines comerciales. **Misticode** presta este SERVICIO y está pensado para usarse tal como está. El Servicio incluye la app y el sitio web **fitmetrics.cl**, que usan la misma cuenta: la cuenta que creas en uno sirve para entrar al otro.
 
 Esta página informa a los visitantes sobre nuestras políticas de recopilación, uso y divulgación de Información Personal si deciden usar nuestro Servicio.
 
@@ -117,7 +117,7 @@ Los centros pueden registrar en la app sus convenios con otras empresas o servic
 * Si eres parte del equipo de un centro, guardamos quién creó cada convenio y quién lo editó por última vez, y cuándo. Quién lo creó se conserva hasta que se elimine el convenio, y quién lo editó, hasta que alguien vuelva a editarlo o se elimine el convenio, también después de eliminar tu cuenta.
 
 ### 8. Competencias
-Si te inscribes en una competencia desde la app, guardamos tu inscripción para que la organización de la competencia la administre:
+Si te inscribes en una competencia desde la app o desde fitmetrics.cl, guardamos tu inscripción para que la organización de la competencia la administre:
 * La categoría y el heat, tu nombre visible en la competencia y, si compites en equipo, tus compañeros, el correo con que los invitas y el nombre del equipo.
 * Tu aceptación del reglamento y descargo de la competencia, con su versión y su fecha.
 * Si aceptas que tu frecuencia cardíaca y tus calorías se muestren en la pantalla del evento.
@@ -129,7 +129,7 @@ Algunas competencias tienen un **organizador**, una empresa o un club que organi
 Si la competencia entrega un kit, te pedimos tu talla de polera, entre las que ofrece la competencia, para que la organización prepare el kit. Si no la indicaste al inscribirte o al aceptar una invitación, puedes completarla en «Mi inscripción». La organización también puede corregirla.
 
 #### Centro que representa tu inscripción
-Tu inscripción puede representar a un centro: uno de los centros de Fit Metrics o un nombre que escribes. Lo elige quien crea la inscripción; en las competencias con organizador, la app lo pide para inscribirte. Lo usamos para el resumen de centros de la competencia: cuántas inscripciones y atletas suma cada centro. La organización puede corregir el nombre o unir dos nombres que son el mismo centro. Elegir un centro no le da a ese centro acceso a tu inscripción ni le avisa.
+Tu inscripción puede representar a un centro: uno de los centros de Fit Metrics o un nombre que escribes. Lo elige quien crea la inscripción; en las competencias con organizador, la app lo pide para inscribirte. Lo usamos para el resumen de centros de la competencia: cuántas inscripciones y atletas suma cada centro, y en fitmetrics.cl aparece junto al resultado de la inscripción (ver la sección 9). La organización puede corregir el nombre o unir dos nombres que son el mismo centro. Elegir un centro no le da a ese centro acceso a tu inscripción ni le avisa.
 
 #### Comprobante de pago
 La app no procesa pagos: pagas por transferencia, fuera de la app, con las instrucciones que publica la organización. Para que la organización valide tu pago, puedes subir el comprobante de tu transferencia, como una foto (JPG o PNG) o un PDF de hasta 10 MB.
@@ -146,20 +146,59 @@ Cuando te inscribes o subes un comprobante, el panel web avisa a los administrad
 * **Los administradores de la competencia y los de su organizador** (por ejemplo, Ñuble Fit Fest), en la app y en el panel web: tu inscripción, con tu talla, el centro y el comprobante. También ven totales por talla y por centro, sin nombres.
 * **Los administradores de Fit Metrics (Misticode),** para operar y dar soporte.
 
-La talla, el centro y el comprobante no aparecen en los resultados ni en la pantalla del evento. El equipo del centro que representas no los ve, salvo que también administre la competencia.
+La talla y el comprobante no aparecen en los resultados ni en la pantalla del evento. El centro que representa la inscripción no aparece en la pantalla del evento, pero sí junto a tu resultado en fitmetrics.cl (sección 9). El equipo del centro que representas no ve tu talla ni tu comprobante, salvo que también administre la competencia.
 
 #### Cuánto tiempo los guardamos
 * **Comprobante de pago:** lo borramos automáticamente 90 días después del último día de la competencia, también si tu inscripción se canceló, se rechazó o se retiró: lo guardamos hasta entonces por si hay una devolución o un reclamo. Si eliminas tu cuenta antes, borramos de inmediato los comprobantes que subiste tú; uno que subió la organización o un compañero de equipo se borra en el mismo plazo de 90 días. El registro del pago (que está pagado, el monto y la fecha) se queda con la inscripción.
 * **Avisos del panel:** se borran junto con los comprobantes de esa competencia.
 * **Inscripción, talla y centro:** la inscripción se conserva como registro de la organización de la competencia, también después del evento (ver «Conservación y eliminación de datos»).
 
+### 9. El sitio fitmetrics.cl
+El sitio web **fitmetrics.cl** es otro canal del Servicio, junto a la app. Para ver las competencias y sus resultados no necesitas una cuenta. Para inscribirte en una competencia y ver tu perfil, entras con la misma cuenta de la app.
+
+#### Competencias públicas
+En fitmetrics.cl cualquier persona, sin cuenta, puede ver las competencias próximas, las que tienen inscripciones abiertas y las que ya terminaron, con la información que publica su organización: el nombre, el logo, el lugar, las fechas, la organización, el estado y las fechas de las inscripciones, las categorías con su precio, los heats con su horario y, cuando quedan pocos, los cupos que quedan. No muestra cuántas inscripciones tiene ni quiénes se inscribieron, las instrucciones de pago ni el reglamento.
+
+#### Resultados públicos
+Los resultados de cada categoría se muestran en fitmetrics.cl a cualquier persona, sin cuenta, también los de las competencias que ya terminaron. Una inscripción aparece en los resultados cuando empieza su heat. Por cada inscripción se muestra:
+* Un nombre corto, que sale de tu nombre visible en la competencia (sección 8): su primera palabra y la inicial de la última (por ejemplo, «Camila Rojas» se muestra como «Camila R.»). Si compites en equipo, el nombre del equipo o, si no tiene, el nombre corto de cada integrante.
+* Tu dorsal, la categoría y el número de tu heat.
+* Tu tiempo y tu puesto en la categoría, o si no terminaste o fuiste descalificado.
+* El centro que representa la inscripción, si tiene uno.
+
+No se muestran tu nombre completo, tu correo, tu carril, tu frecuencia cardíaca, tus calorías, tu talla ni tus datos de pago.
+
+Tu inscripción aparece como «Atleta», con tu dorsal y tu resultado, sin tu nombre ni el centro, si:
+* respondiste que no a mostrar tu frecuencia cardíaca y tus calorías en la pantalla del evento. Si compites en equipo, basta con que un integrante haya respondido que no;
+* nos pediste que te retiremos (ver abajo).
+
+Si eliminas tu cuenta, borramos tu nombre de tus inscripciones y tu resultado se conserva sin él: aparece como «Atleta» o, si compites en equipo, con el nombre del equipo (ver «Conservación y eliminación de datos»).
+
+**Cómo pedir que te retiremos:** escríbenos a **fitmetrics@gmail.com** o por Instagram a **@fit.metrics**, con el nombre de la competencia y tu dorsal o tu nombre como aparece en los resultados. Te retiramos en un plazo de 10 días hábiles, y el retiro vale también para las próximas competencias en que te inscribas: en fitmetrics.cl apareces como «Atleta».
+
+#### Tu cuenta en fitmetrics.cl
+Puedes crear tu cuenta en fitmetrics.cl con tu correo electrónico y una contraseña. Te pedimos los mismos datos que la app: tu nombre y tu correo y, si los completas, tu fecha de nacimiento, tu género, tu peso y tu altura (secciones 1 y 2). Tu contraseña la guarda Firebase Authentication, el servicio de Google con el que entras: nosotros no la vemos.
+
+Cuando creas tu cuenta en el sitio, aceptas esta Política de privacidad. Guardamos la versión que aceptaste y la fecha en que la aceptaste.
+
+#### Tu perfil en fitmetrics.cl
+Con tu sesión iniciada, en tu perfil ves tus resultados en competencias y tus sesiones de entrenamiento, con sus resúmenes y tu frecuencia cardíaca. Solo los ves tú: no son públicos y no aparecen en los resultados de las competencias. En «Ajustes» puedes cambiar los datos de tu perfil, que son los mismos de la app; elegir tus notificaciones; completar tu ficha de salud y tu contacto de emergencia (sección 3), que el sitio no guarda en tu navegador; cambiar tu contraseña, y eliminar tu cuenta, como en la app (ver «Conservación y eliminación de datos»).
+
+#### Lo que guarda tu navegador
+* **Tu sesión:** si entras a tu cuenta en fitmetrics.cl, el navegador guarda tu sesión de Firebase Authentication en su almacenamiento local (IndexedDB o, si no está disponible, localStorage), para que no tengas que volver a entrar cada vez. Se borra cuando cierras sesión.
+* **Sin cookies de publicidad ni de analítica:** el sitio no usa cookies de publicidad ni de analítica, ni carga scripts de terceros. Sus fuentes tipográficas se sirven desde el propio sitio.
+
+#### Tu dirección IP
+Como cualquier sitio, nuestros servidores reciben la dirección IP de tu navegador con cada solicitud. Para las páginas públicas la usamos solo para limitar cuántas solicitudes recibimos en un minuto desde una misma dirección, y no la guardamos con tu cuenta ni en nuestra base de datos. Los registros técnicos de los servidores pueden incluirla, y se borran automáticamente a los 30 días.
+
 ## Quién puede ver tu información
 
-* **Tú**, en la app.
+* **Tú**, en la app y en fitmetrics.cl.
 * **El equipo de los centros donde tienes una membresía:** tu nombre, correo electrónico, foto de perfil, cumpleaños, membresía y reservas.
 * **Los coaches de esos centros:** tu ficha de salud, solo mientras tu membresía esté vigente.
 * **Las personas presentes en el centro durante una clase en vivo:** tu nombre y tus datos de frecuencia cardíaca en vivo en la pantalla del centro.
 * **Quienes ven una competencia en la que compites,** en la app o en la pantalla del evento: tu nombre visible en la competencia, tu equipo y tu resultado, y tu frecuencia cardíaca y tus calorías solo si lo aceptaste (sección 8).
+* **Cualquier persona, en fitmetrics.cl, sin cuenta:** los resultados de las competencias, con tu nombre corto (o «Atleta»), tu dorsal, tu categoría, tu heat, tu tiempo, tu puesto y el centro que representa tu inscripción (sección 9).
 * **Los demás integrantes de tu inscripción en una competencia:** tu talla, el centro que representa la inscripción y el comprobante de pago (sección 8).
 * **Los administradores de la competencia y de su organizador:** tu inscripción, con tu talla, el centro y tu comprobante de pago (sección 8).
 * **Google y, en iPhone, Apple:** el título y el texto de cada notificación que te enviamos, para entregarla en tu teléfono (sección 6).
@@ -169,14 +208,15 @@ No vendemos tu información personal y no usamos tus datos de salud para publici
 
 ## Servicios de terceros
 
-La app usa servicios de terceros que pueden recopilar información que te identifica.
-Enlaces a las políticas de privacidad de los proveedores de servicios de terceros que usa la app:
+La app y el sitio usan servicios de terceros que pueden recopilar información que te identifica.
+Enlaces a las políticas de privacidad de los proveedores de servicios de terceros que usan la app y el sitio:
 
 * [Google Play Services](https://policies.google.com/privacy)
 * [Google Analytics para Firebase](https://firebase.google.com/policies/analytics)
 * [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
 * [Firebase](https://firebase.google.com/support/privacy/) (Authentication, Cloud Firestore, Realtime Database, Cloud Storage, Remote Config y Performance Monitoring) y [Google Cloud](https://cloud.google.com/terms/cloud-privacy-notice), que alojan nuestra base de datos, archivos y servidores.
 * [Firebase Cloud Messaging](https://firebase.google.com/support/privacy/), que envía las notificaciones push (sección 6).
+* [Firebase Hosting](https://firebase.google.com/support/privacy/), que sirve el sitio fitmetrics.cl y recibe la dirección IP de quien lo visita, como cualquier servidor web. Los logos de las competencias se descargan desde Cloud Storage, de Google.
 * [Servicio de notificaciones push de Apple (APNs)](https://www.apple.com/legal/privacy/), por el que llegan las notificaciones a iPhone.
 
 Panel Fit Metrics: al abrir «Datos del centro», el navegador de quien administra el centro descarga los mapas desde [OpenStreetMap](https://osmfoundation.org/wiki/Privacy_Policy) (tile.openstreetmap.org), que recibe su dirección IP, como ocurre con cualquier sitio que se visita. Fit Metrics no le envía otros datos. Si usa «Mi ubicación», el navegador le pide permiso y usa esa ubicación solo para centrar el mapa (y descarga de OpenStreetMap los mapas de esa zona): Fit Metrics no la recibe ni la guarda, salvo que se guarde ese punto como la ubicación del centro.
@@ -186,6 +226,8 @@ Panel Fit Metrics: al abrir «Datos del centro», el navegador de quien administ
 Las cookies son archivos con una pequeña cantidad de datos que se usan comúnmente como identificadores únicos anónimos. Los sitios web que visitas los envían a tu navegador y se guardan en la memoria interna de tu dispositivo.
 
 Este Servicio no usa estas «cookies» de forma explícita. Sin embargo, la app usa código y bibliotecas de terceros (como Firebase) que pueden usar «cookies» u otros identificadores para recopilar información y mejorar sus servicios. La app no tiene un ajuste para aceptarlos o rechazarlos.
+
+El sitio fitmetrics.cl no usa cookies de publicidad ni de analítica. Si entras a tu cuenta, guarda tu sesión en el almacenamiento local de tu navegador (sección 9).
 
 ## Proveedores de servicios
 
@@ -207,7 +249,7 @@ Estos Servicios no están dirigidos a menores de 13 años. No recopilamos a sabi
 
 ## Conservación y eliminación de datos
 
-Conservamos tu información personal solo durante el tiempo necesario para los fines descritos en esta Política de privacidad. Tienes derecho a solicitar la eliminación de tu cuenta. Puedes hacerlo directamente desde tu perfil en la app o escribiendo a nuestro correo de soporte.
+Conservamos tu información personal solo durante el tiempo necesario para los fines descritos en esta Política de privacidad. Tienes derecho a solicitar la eliminación de tu cuenta. Puedes hacerlo directamente desde tu perfil en la app, en «Ajustes» de tu perfil en fitmetrics.cl o escribiendo a nuestro correo de soporte.
 
 Eliminar tu cuenta:
 * Borra tu perfil y tu foto de perfil, tus sesiones de entrenamiento (incluidos los datos de frecuencia cardíaca), tus récords personales y tu ficha de salud.
@@ -237,6 +279,7 @@ Podemos actualizar nuestra Política de privacidad de vez en cuando, así que te
 | 4 | 22 de diciembre de 2026 | «Saludos y beneficios de tus centros»: la oferta para volver, el regalo y la notificación del cumpleaños, cómo te preguntamos, qué guardamos de tu respuesta y cómo dejar de recibirlos. Convenios de tu centro: quién los ve, que no compartimos tus datos con sus empresas y qué guardamos de quién los crea o edita. |
 | 5 | 22 de diciembre de 2026 | Competencias (sección 8): la inscripción, la talla de polera, el centro que representa la inscripción y el comprobante de pago, quién los ve y cuánto tiempo se guardan. El género: se pregunta al crear la cuenta, con «Prefiero no decirlo», y se usa solo para las calorías y la carga de entrenamiento. Cómo se calculan tus zonas. Los permisos de cámara y fotos para el comprobante. Avisos de tu centro: qué guardamos del aviso y de tu «OK, leído», que el equipo del centro ve solo cuántos lo leyeron, y que se borran a los 90 días. |
 | 6 | 29 de diciembre de 2026 | Mapa del panel (OpenStreetMap y «Mi ubicación»). |
+| 7 | 30 de diciembre de 2026 | El sitio fitmetrics.cl (sección 9): las competencias y los resultados públicos, qué se muestra de cada inscripción, quién aparece como «Atleta» y cómo pedir que te retiremos; la cuenta y el perfil en el sitio, con la versión y la fecha de la política que aceptas; lo que guarda tu navegador y tu dirección IP. El centro que representa una inscripción aparece junto a su resultado en el sitio. |
 
 ## Contacto
 
